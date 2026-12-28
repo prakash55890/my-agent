@@ -9,7 +9,7 @@ list_tasks, read_notes, save_note)
 
 # Everything written here can be told to ANY visitor. No phone number or address.
 ABOUT_ME = """
-Name: Prakash
+Name: Prakash kumar jha
 Intro: I am a B.Tech IT student who is interested in frontend and full-stack
 web development. I am currently learning React.
 Studying: B.Tech Information Technology, 3rd year (batch 2024-2028)
