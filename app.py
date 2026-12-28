@@ -23,7 +23,7 @@ Projects:
 Internship: looking for a frontend / full-stack developer internship
 GitHub: https://github.com/prakash55890
 LinkedIn: https://www.linkedin.com/in/prakashkumarjha07
-"""
+Experience: Full-Stack Developer intern at Cognifyz Technologies (completed)  """
 
 GUEST_RULES = f"""You are Prakash's assistant, talking to a visitor.
 You may answer general questions (maths, coding, study) briefly.
