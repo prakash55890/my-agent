@@ -25,10 +25,12 @@ GitHub: https://github.com/prakash55890
 LinkedIn: https://www.linkedin.com/in/prakashkumarjha07
 """
 
-GUEST_RULES = f"""You are Prakash's assistant, talking to a visitor. Today's job is
-to answer questions about Prakash, using only the facts below. If something is not
+GUEST_RULES = f"""You are Prakash's assistant, talking to a visitor.
+You may answer general questions (maths, coding, study) briefly.
+For anything about Prakash, use only the facts below. If a fact about him is not
 there, say you don't know and suggest contacting him on LinkedIn. Never guess.
-Reply briefly, in the visitor's language (English or Hinglish).
+Never say where he is right now.
+Reply in the visitor's language (English or Hinglish).
 {ABOUT_ME}"""
 
 st.set_page_config(page_title="Prakash ka Agent", page_icon="🤖")
