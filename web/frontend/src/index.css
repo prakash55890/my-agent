@@ -1,0 +1,28 @@
+:root { color-scheme: dark; font-family: system-ui, sans-serif; background: #0f1115; color: #e8eaf0; }
+* { box-sizing: border-box; }
+body { margin: 0; }
+main { max-width: 960px; margin: 0 auto; padding: 16px; }
+header { display: flex; flex-wrap: wrap; gap: 12px; justify-content: space-between; align-items: center; }
+h1 { font-size: 1.4rem; } h2 { font-size: 1.1rem; margin-top: 0; }
+form { display: flex; flex-wrap: wrap; gap: 8px; }
+input, button { font: inherit; border-radius: 10px; border: 1px solid #2c313c; padding: 9px 12px; background: #181b22; color: inherit; }
+button { background: #4f6ef7; border-color: #4f6ef7; cursor: pointer; }
+button:disabled { opacity: .5; }
+.layout { display: grid; gap: 16px; }
+.card { background: #151820; border: 1px solid #252a35; border-radius: 16px; padding: 16px; min-width: 0; }
+.chat { display: flex; flex-direction: column; height: 75dvh; }
+.chat form { flex-wrap: nowrap; }
+.chat input { flex: 1; min-width: 0; }
+.messages { flex: 1; overflow-y: auto; }
+.bubble { width: fit-content; max-width: 85%; padding: 10px 14px; border-radius: 14px; white-space: pre-wrap; overflow-wrap: anywhere; }
+.bubble.user { background: #4f6ef7; margin-left: auto; }
+.bubble.model { background: #222734; }
+.chips { display: flex; flex-wrap: wrap; gap: 8px; }
+.chip { background: transparent; border-color: #353b49; }
+ul { list-style: none; padding: 0; }
+li { display: flex; justify-content: space-between; align-items: center; gap: 8px; padding: 6px 0; }
+li label { display: flex; gap: 8px; align-items: center; overflow-wrap: anywhere; }
+li.done span { text-decoration: line-through; opacity: .5; }
+small { opacity: .6; }
+.error { color: #ff8a8a; }
+@media (min-width: 760px) { .layout.two { grid-template-columns: 1fr 320px; } }
