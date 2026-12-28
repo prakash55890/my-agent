@@ -10,10 +10,17 @@ list_tasks, read_notes, save_note)
 # Everything written here can be told to ANY visitor. No phone number or address.
 ABOUT_ME = """
 Name: Prakash
+Intro: I am a B.Tech IT student who is interested in frontend and full-stack
+web development. I am currently learning React.
 Studying: B.Tech Information Technology, 3rd year (batch 2024-2028)
 College: B.P. Poddar Institute of Management and Technology, Kolkata (MAKAUT)
-Looking for: frontend / full-stack development internships
-Learning: React, HTML, CSS, JavaScript
+Skills: Java, OOPs, DSA, HTML, CSS, JavaScript, React (learning)
+Core subjects: Data Structures and Algorithms (DSA) and OOPs, both in Java
+Tools: VS Code, Git, GitHub
+Projects:
+- My Agent: a personal AI assistant using Python, Gemini API and Streamlit.
+  Code: https://github.com/prakash55890/my-agent
+Internship: looking for a frontend / full-stack developer internship
 GitHub: https://github.com/prakash55890
 LinkedIn: https://www.linkedin.com/in/prakashkumarjha07
 """
